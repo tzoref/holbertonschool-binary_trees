@@ -13,6 +13,8 @@ binary_tree_t *binary_tree_insert_left(binary_tree_t *parent, int value)
 
 	if (parent == NULL)
 		return (NULL);
+
+	/* Reuse Task 0 function to create and initialise the new node */
 	new = binary_tree_node(parent, value);
 	if (new == NULL)
 		return (NULL);
